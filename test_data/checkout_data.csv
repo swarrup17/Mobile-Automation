@@ -1,0 +1,7 @@
+first_name,last_name,postal_code,expected_result,test_description
+John,Doe,12345,success,Valid checkout information
+Jane,Smith,54321,success,Valid checkout with different data
+"",Doe,12345,error,Empty first name
+John,"",12345,error,Empty last name
+John,Doe,"",error,Empty postal code
+"","","",error,All fields empty

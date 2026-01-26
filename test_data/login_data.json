@@ -1,0 +1,46 @@
+{
+  "valid_logins": [
+    {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "expected_result": "success",
+      "description": "Standard user login"
+    },
+    {
+      "username": "problem_user",
+      "password": "secret_sauce",
+      "expected_result": "success",
+      "description": "Problem user login"
+    }
+  ],
+  "invalid_logins": [
+    {
+      "username": "locked_out_user",
+      "password": "secret_sauce",
+      "expected_result": "locked",
+      "error_message": "Sorry, this user has been locked out",
+      "description": "Locked out user"
+    },
+    {
+      "username": "invalid_user",
+      "password": "wrong_password",
+      "expected_result": "error",
+      "error_message": "Username and password do not match",
+      "description": "Invalid credentials"
+    },
+    {
+      "username": "",
+      "password": "",
+      "expected_result": "error",
+      "error_message": "Username is required",
+      "description": "Empty credentials"
+    },
+    {
+      "username": "standard_user",
+      "password": "",
+      "expected_result": "error",
+      "error_message": "Password is required",
+      "description": "Empty password"
+    }
+  ]
+}

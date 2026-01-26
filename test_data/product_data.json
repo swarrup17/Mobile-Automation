@@ -1,0 +1,45 @@
+{
+  "sort_options": [
+    {
+      "option": "Name (A to Z)",
+      "accessibility_id": "xpath=//android.widget.TextView[@text='Name (A to Z)']",
+      "expected_first_product": "Sauce Labs Backpack",
+      "description": "Sort by name ascending"
+    },
+    {
+      "option": "Name (Z to A)",
+      "accessibility_id": "xpath=//android.widget.TextView[@text='Name (Z to A)']",
+      "expected_first_product": "Test.allTheThings() T-Shirt (Red)",
+      "description": "Sort by name descending"
+    },
+    {
+      "option": "Price (low to high)",
+      "accessibility_id": "xpath=//android.widget.TextView[@text='Price (low to high)']",
+      "expected_first_price": "$7.99",
+      "description": "Sort by price ascending"
+    },
+    {
+      "option": "Price (high to low)",
+      "accessibility_id": "xpath=//android.widget.TextView[@text='Price (high to low)']",
+      "expected_first_price": "$49.99",
+      "description": "Sort by price descending"
+    }
+  ],
+  "cart_scenarios": [
+    {
+      "products_to_add": 1,
+      "expected_cart_count": "1",
+      "description": "Add single product to cart"
+    },
+    {
+      "products_to_add": 3,
+      "expected_cart_count": "3",
+      "description": "Add multiple products to cart"
+    },
+    {
+      "products_to_add": 6,
+      "expected_cart_count": "6",
+      "description": "Add all products to cart"
+    }
+  ]
+}

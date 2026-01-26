@@ -1,0 +1,9 @@
+username,password,expected_result,test_description
+standard_user,secret_sauce,success,Valid credentials login
+locked_out_user,secret_sauce,locked,Locked user login
+problem_user,secret_sauce,success,Problem user login
+invalid_user,wrong_password,error,Invalid username
+standard_user,wrong_password,error,Invalid password
+"","",error,Empty credentials
+standard_user,"",error,Empty password
+"",secret_sauce,error,Empty username
